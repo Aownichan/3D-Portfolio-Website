@@ -216,15 +216,93 @@
   gap: 4vmin;
   left: 50%;
   top: 50%;
-  transform: translate(0%, -50%); 
+  transform: translate(0px, -50%);
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
   user-select: none; /* -- Prevent image highlighting -- */
+  -webkit-user-select: none;
+  touch-action: pan-y; /* -- Let the page scroll vertically, gallery handles horizontal drags -- */
+  cursor: grab;
+}
+
+#image-track:active {
+  cursor: grabbing;
 }
 
 #image-track > .image {
   width: 37vmin;
   height: 36vmin;
+  flex-shrink: 0;
   object-fit: cover;
   object-position: 100% center;
+  transition: object-position 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  -webkit-user-drag: none;
+}
+
+/* -- Full-screen image viewer -- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 3, 20, 0.92);
+  padding: 4rem 1rem;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.lightbox-btn {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  width: 3rem;
+  height: 3rem;
+  font-size: 2rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.lightbox-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.lightbox-close {
+  top: 1rem;
+  right: 1rem;
+}
+
+.lightbox-prev {
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-next {
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-count {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #aaa6c3;
+  font-size: 14px;
 }
 
 @keyframes mulShdSpin {

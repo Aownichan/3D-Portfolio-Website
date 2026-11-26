@@ -19,13 +19,19 @@ import reactjs from "./tech/reactjs.png";
 import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
-import threejs from "./tech/threejs.svg";
+import threejs from "./tech/threejs.png";
 import express from "./tech/express.png";
 import mui from "./tech/MUI.png";
+import python from "./tech/python.png";
+import vite from "./tech/vite.png";
+import vitest from "./tech/vitest.png";
+import sqlite from "./tech/sqlite.png";
+import scorm from "./tech/scorm.png";
 
 import upwork from "./company/upwork.png";
 import mql from "./company/mql.png";
 import mudirr from "./company/mudirr.png";
+import DI from "./company/DI.png";
 
 import EC from "./EC.png";
 import IMS from "./IMS.png";
@@ -57,13 +63,19 @@ export {
   tailwind,
   typescript,
   threejs,
+  vitest,
+  sqlite,
   EC,
   IMS,
   SP,
   PW,
+  python,
+  scorm,
+  vite,
   upwork,
   mql,
   express,
   mui,
-  mudirr
+  mudirr,
+  DI
 };

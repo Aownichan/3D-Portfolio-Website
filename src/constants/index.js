@@ -13,6 +13,12 @@ import {
     mongodb,
     git,
     docker,
+    typescript,
+    vite,
+    vitest,
+    python,
+    sqlite,
+    scorm,
     upwork,
     mql,
     EC,
@@ -22,7 +28,8 @@ import {
     threejs,
     express,
     mui,
-    mudirr
+    mudirr,
+    DI
   } from "../assets";
   
   export const navLinks = [
@@ -42,20 +49,24 @@ import {
   
   const services = [
     {
-      title: "MERN Developer",
-      icon: web,
+      title: "E-Learning Engineer",
+      description: "15+ interactive SCORM modules in React & TypeScript for global tech companies",
+      icon: creator,
     },
     {
-      title: ".NET Developer",
-      icon: mobile,
-    },
-    {
-      title: "Documentation Specialist",
+      title: "AI Product Developer",
+      description: "LLM chat, learning-analytics dashboards and AI-assisted data import, end to end",
       icon: backend,
     },
     {
-      title: "Article Writer/SEO Manager",
-      icon: creator,
+      title: "Accessibility Specialist",
+      description: "WCAG audits and accessible UIs for a global technology company and German public-sector clients",
+      icon: mobile,
+    },
+    {
+      title: "Full-Stack Developer",
+      description: "React, Node.js & Docker apps, shared component libraries, CI/CD and automated testing",
+      icon: web,
     },
   ];
   
@@ -112,6 +123,30 @@ import {
       name: "docker",
       icon: docker,
     },
+    {
+      name: "typescript",
+      icon: typescript,
+    },
+    {
+      name: "python",
+      icon: python,
+    },
+    {
+      name: "Vite",
+      icon: vite
+    },
+    {
+      name: "Vitest",
+      icon: vitest
+    },
+    {
+      name: "SQLite",
+      icon: sqlite
+    },
+    {
+      name: "SCORM",
+      icon: scorm
+    }
   ];
   
   const experiences = [
@@ -120,7 +155,7 @@ import {
       company_name: "UpWork",
       icon: upwork,
       iconBg: "#E6DEDD",
-      date: "December 2020 - Present",
+      date: "2020 - 2023",
       points: [
         "Writing well-researched articles on various topics including technology, business, and finance.",
         "Worked under tight deadlines and delivered high-quality work.",
@@ -133,7 +168,7 @@ import {
       company_name: "UpWork",
       icon: upwork,
       iconBg: "#E6DEDD",
-      date: "November 2022 - Present",
+      date: "2022 - 2023",
       points: [
         "Optimizing websites to increase organic traffic and improve search engine rankings.",
         "Conducting keyword research and developing content strategies to increase rankings on all major search networks.",
@@ -146,7 +181,7 @@ import {
       company_name: "MQL Development",
       icon: mql,
       iconBg: "#E6DEDD",
-      date: "September 2023 - January 2024",
+      date: "2023 - 2024",
       points: [
         "Developing and maintaining web applications using MERN stack and other related technologies.",
         "Developing and maintaining desktop applications using C# (.NET) and other related technologies.",
@@ -159,11 +194,26 @@ import {
       company_name: "Mudirr",
       icon: mudirr,
       iconBg: "#E6DEDD",
-      date: "February 2024 - Present",
+      date: "2024 - 2024",
       points: [
         "Developing and maintaining various startups using MERN stack and other related technologies.",
         "Deploying and maintaining web applications on AWS and other cloud platforms.",
         "Creating containerized applications using Docker.",
+      ],
+    },
+        {
+      title: "Software Engineer",
+      company_name: "Didactic Innovations",
+      icon: DI,
+      iconBg: "#E6DEDD",
+      date: "2024 - present",
+      points: [
+        "Developed interactive e-learning applications with React and TypeScript for corporate clients including multiple global technology companies. The work covers more than 15 modules, packaged as SCORM for delivery through a Learning Management System (LMS).",
+        "Built AI-powered products end to end, including the frontend of a learning-analytics platform (LAS) with LLM chat, interactive dashboards (Vega-Lite, ECharts) and an AI-assisted data-import wizard, working alongside a Python/FastAPI and LangChain backend.",
+        "Delivered accessible (WCAG) interfaces for corporate clients and German public-sector clients. This included accessibility audits and stakeholder reports for the a global technology company modules, keyboard and screen-reader support, and automated accessibility testing with axe-core and Playwright.",
+        "Extended and maintained a shared React/MUI component library used across the company's COLORS learning apps, adding configurable component variants, accessibility fixes and test coverage, and resolving SonarQube and CI issues.",
+        "Contributed to full-stack internal tools such as an intern management hub (React frontend, Node.js backend, Docker deployment). I also wrote API contracts and technical documentation for the frontend–backend boundary.",
+        "Worked in Agile, ticket-driven teams using GitLab CI/CD, code review, automated testing (Vitest, React Testing Library, Playwright) and AI-assisted development tools, collaborating with designers, project managers and backend developers.",
       ],
     },
   ];
@@ -199,7 +249,7 @@ import {
     {
       name: "Express Charity",
       description:
-        "An online charity management platform for a UK-based NGO organization (Global Reach). Highly focused on data visualization (graphs, data grids, custom cards, etc.), with modules on user management, beneficiary verification, real-time-chat, and donation trails.",
+        "My bachelor's final year project (FYP): an online charity management platform for a UK-based NGO organization (Global Reach). Highly focused on data visualization (graphs, data grids, custom cards, etc.), with modules on user management, beneficiary verification, real-time-chat, and donation trails.",
       tags: [
         {
           name: "MERN",
@@ -216,11 +266,12 @@ import {
       ],
       image: EC,
       source_code_link: "https://github.com/Aownichan/Express-Charity",
+      live_link: "https://express-charity.vercel.app",
     },
     {
       name: "SteamPunk",
       description:
-        "A frontend focused digital game store. Contains pages with moving backgrounds, animated buttons, and imbedded video trailers. Backend focuses on user management (login/signup), and an admin portal to manage registered users.",
+        "My first web development project during my bachelor's: a frontend focused digital game store. Contains pages with moving backgrounds, animated buttons, and imbedded video trailers. Backend focuses on user management (login/signup), and an admin portal to manage registered users.",
       tags: [
         {
           name: "HTML 5",
@@ -237,11 +288,12 @@ import {
       ],
       image: SP,
       source_code_link: "https://github.com/Aownichan/SteamPunk-project",
+      live_link: "https://steampunk-project.onrender.com",
     },
     {
       name: "IMS (Inventory Management System)",
       description:
-        "A beautiful desktop application for managing inventory and performing CRUD operations. Contains modules for managing products and product details (quantity, price), generating sales receipt, and a buyers portal.",
+        "A course project during my bachelor's: a beautiful desktop application for managing inventory and performing CRUD operations. Contains modules for managing products and product details (quantity, price), generating sales receipt, and a buyers portal.",
       tags: [
         {
           name: "C#",
@@ -279,6 +331,8 @@ import {
       ],
       image: PW,
       source_code_link: "https://github.com/Aownichan/3D-Portfolio-Website",
+      // Add `live_link: "https://..."` to any project to show a "View live demo" button
+      // (e.g. once it's deployed on Vercel). Projects without one just show the GitHub button.
     },
   ];
   
